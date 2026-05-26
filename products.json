@@ -1,0 +1,44 @@
+[
+  {
+    "uid": "1E 29 D5 05",
+    "name": "Reusable Water Bottle",
+    "category": "Beverage",
+    "eco": true,
+    "price": 149.00
+  },
+  {
+    "uid": "5C 6C 90 04",
+    "name": "Chips Packet",
+    "category": "Snacks",
+    "eco": false,
+    "price": 20.00
+  },
+  {
+    "uid": "D1 88 3A FE",
+    "name": "Paper Bag",
+    "category": "Packaging",
+    "eco": true,
+    "price": 10.00
+  },
+  {
+    "uid": "C4 55 AA 32",
+    "name": "Styrofoam Cup",
+    "category": "Beverage",
+    "eco": false,
+    "price": 5.00
+  },
+  {
+    "uid": "E2 71 BD 08",
+    "name": "Bamboo Toothbrush",
+    "category": "Personal Care",
+    "eco": true,
+    "price": 89.00
+  },
+  {
+    "uid": "F9 03 DE 77",
+    "name": "Plastic Straw Pack",
+    "category": "Accessory",
+    "eco": false,
+    "price": 30.00
+  }
+]
